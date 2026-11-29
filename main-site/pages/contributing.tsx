@@ -50,24 +50,32 @@ const ContributingPage = () => (
                     contributing, and understand what it's doing. We ask that
                     you please respect that people will be reviewing your code,
                     and that you have proofread it and understand it before
-                    submitting.
+                    submitting. You are responsible for every part of what you
+                    submit, including content produced with tools. Only submit
+                    changes that you have personally reviewed and verified to
+                    the best of your ability. You should be able to explain why
+                    the change is needed, how it works, and what tradeoffs it
+                    makes. Be prepared to answer questions and remain involved
+                    until the contribution is complete.
                 </li>
                 <li>
-                    <strong>No agentic co-authors.</strong> While we do not have
-                    a hard rule against AI-assisted development, we ask that all
+                    <strong>No AI co-authors.</strong> While we do not have a
+                    hard rule against AI-assisted development, we ask that all
                     code is vetted by a human contributor before submission.
-                    Including agentic co-author(s) implies a level of vetting
-                    far below what we expect. Even if it's not actually added by
-                    an agent harness, this still applies if it typically would
-                    be.
+                    Including AI co-author(s) implies a level of vetting far
+                    below what we expect. Even if it's not actually added by an
+                    AI tool, this still applies if it typically would be.
                 </li>
                 <li>
                     <strong>Write clear prose.</strong> Ensure your writing in
-                    all parts of the PR is clear. This includes the title,
-                    description, commit messages, code documentation, and
-                    comments. Text that is obviously AI-generated should not be
-                    present, and may result in only partial reviews until it is
-                    cleaned up.
+                    all parts of the PR is clear and in your own words. This
+                    includes the title, description, commit messages, code
+                    documentation, and comments. Communication should be written
+                    by you; do not use AI as a proxy for the conversation.
+                    Validate any tool output you rely on, then communicate the
+                    relevant conclusions yourself. Text that is obviously
+                    AI-generated should not be present, and may result in only
+                    partial reviews until it is cleaned up.
                 </li>
             </ul>
 
@@ -94,14 +102,15 @@ const ContributingPage = () => (
                     and write away!
                 </li>
                 <li>
-                    <strong>AI Disclosure.</strong> Beyond a certain point, we
-                    require that you disclose the level of AI involvement as
-                    part of your pull request description. If the committed code
-                    in your PR is more than 50% directly written by AI, you
-                    should disclose your best estimate of that percentage. PRs
-                    that are more than 90% AI generated and that contain a
-                    significant amount of changes have a higher chance of being
-                    rejected, as it may make it difficult for us to review.
+                    <strong>AI Disclosure.</strong> Disclose meaningful AI
+                    involvement as part of your pull request description. Beyond
+                    a certain point, we require that you disclose the level of
+                    AI involvement. If the committed code in your PR is more
+                    than 50% directly written by AI, you should disclose your
+                    best estimate of that percentage. PRs that are more than 90%
+                    AI generated and that contain a significant amount of
+                    changes have a higher chance of being rejected, as it may
+                    make it difficult for us to review.
                 </li>
             </ol>
             <p>
