@@ -53,11 +53,13 @@ const ContributingPage = () => (
                     submitting.
                 </li>
                 <li>
-                    <strong>No non-human co-authors.</strong> While we do not
-                    have a hard rule against AI-assisted development, we ask
-                    that all code is vetted by a human contributor before
-                    submission. Including a non-human co-author implies a level
-                    of vetting far below what we expect.
+                    <strong>No agentic co-authors.</strong> While we do not have
+                    a hard rule against AI-assisted development, we ask that all
+                    code is vetted by a human contributor before submission.
+                    Including agentic co-author(s) implies a level of vetting
+                    far below what we expect. Even if it's not actually added by
+                    an agent harness, this still applies if it typically would
+                    be.
                 </li>
                 <li>
                     <strong>Write clear prose.</strong> Ensure your writing in
