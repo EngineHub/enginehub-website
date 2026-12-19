@@ -20,7 +20,7 @@
     },
     "dependencies": {
         "husky": "^9.1.7",
-        "lint-staged": "^17.6.3",
+        "lint-staged": "^17.7.0",
         "postinstall-postinstall": "^2.1.0"
     },
     "scripts": {
@@ -33,11 +33,11 @@
         "lint:fix": "yarn workspaces foreach -A -pt --exclude enginehub-websites run lint:fix",
         "type-check": "yarn workspaces foreach -A -pt --exclude enginehub-websites run type-check"
     },
-    "packageManager": "yarn@4.18.1",
+    "packageManager": "yarn@4.19.0",
     "devDependencies": {
-        "oxfmt": "^0.81.0",
-        "oxlint": "^1.96.0",
-        "oxlint-tsgolint": "^7.0.2009",
+        "oxfmt": "^0.83.0",
+        "oxlint": "^1.98.0",
+        "oxlint-tsgolint": "^7.1.2000",
         "typescript-plugin-css-modules": "^5.3.1"
     }
 }

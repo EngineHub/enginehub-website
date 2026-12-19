@@ -20,7 +20,10 @@ const useSponsorComponents = () => {
     return useMemo(
         () => [
             () => (
-                <a href="https://billing.apexminecrafthosting.com/aff.php?aff=3108">
+                <a
+                    href="https://billing.apexminecrafthosting.com/aff.php?aff=3108"
+                    rel="sponsored"
+                >
                     <picture>
                         <source
                             media="(prefers-color-scheme: dark)"
