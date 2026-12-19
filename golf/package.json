@@ -6,7 +6,7 @@
     "author": "EngineHub",
     "type": "module",
     "dependencies": {
-        "@enginehub/schematicwebviewer": "^5.0.1",
+        "@enginehub/schematicwebviewer": "^6.0.0",
         "@enginehub/shared": "workspace:*",
         "@fortawesome/fontawesome-svg-core": "^7.3.1",
         "@fortawesome/free-solid-svg-icons": "^7.3.1",

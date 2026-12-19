@@ -28,12 +28,21 @@ export const Schematic: FC<SchematicProps> = ({
 
     useEffect(() => {
         if (schematic && ref.current) {
+            const prefersReducedMotion = window.matchMedia(
+                '(prefers-reduced-motion: reduce)'
+            ).matches;
+
             import('@enginehub/schematicwebviewer')
-                .then(({ renderSchematic }) =>
-                    renderSchematic(ref.current!, schematic, {
+                .then(({ createRendererAndLoad }) =>
+                    createRendererAndLoad(ref.current!, schematic, {
                         corsBypassUrl: 'https://corsanywhere.enginehub.org/',
                         renderBars: !preview,
-                        orbitSpeed: 0.01
+                        orbitSpeed: 0.01,
+                        orbit: !prefersReducedMotion,
+                        backgroundColor: 'transparent',
+                        graphics: {
+                            antiAliasing: true
+                        }
                     })
                 )
                 .then(schematicViewer => {

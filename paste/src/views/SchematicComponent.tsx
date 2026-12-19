@@ -83,12 +83,17 @@ const SchematicComponent: FC<PasteProps> = ({ paste, metadata }) => {
 
         if (paste && ref.current) {
             import('@enginehub/schematicwebviewer')
-                .then(({ renderSchematic }) =>
+                .then(({ createRendererAndLoad }) =>
                     // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                    renderSchematic(ref.current!, paste, {
+                    createRendererAndLoad(ref.current!, paste, {
                         corsBypassUrl: 'https://corsanywhere.enginehub.org/',
                         renderBars: false,
-                        renderArrow: false
+                        renderArrow: false,
+                        backgroundColor: 'transparent',
+                        orbit: false,
+                        graphics: {
+                            antiAliasing: true
+                        }
                     })
                 )
                 .then(schematicViewer => {

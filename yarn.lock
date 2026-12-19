@@ -36,10 +36,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babylonjs/core@npm:^8.42.0":
-  version: 8.56.2
-  resolution: "@babylonjs/core@npm:8.56.2"
-  checksum: 10/133822c755e374cf64fcc11afe917d31a21ca5a6f792714cdbe526ba522a180f6577f3226e69dace4f60a12388c6fd24d395d1b9f6d9a52af61660a2297cdc99
+"@babylonjs/core@npm:^9.40.0":
+  version: 9.40.0
+  resolution: "@babylonjs/core@npm:9.40.0"
+  checksum: 10/af78ff97e0398976029ee5b9e9ace647001ddbc618bcb9c76299cabb83702ece5963c6838eeb731704e2e41aaa160c4d1867313f785c75570b84dc8c17c43083
   languageName: node
   linkType: hard
 
@@ -775,7 +775,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@enginehub/nbt-ts@npm:^1.3.5":
+"@enginehub/nbt-ts@npm:^1.3.5, @enginehub/nbt-ts@npm:^1.4.1":
   version: 1.4.1
   resolution: "@enginehub/nbt-ts@npm:1.4.1"
   checksum: 10/47970601a23d6199823b993a3a7cee69e54e07bb502dd8cbd6f045ede9c03718142f8c3d937ccae79cd8c6a71604ef876559bb8f183ea6870c2feb7b629010f4
@@ -791,18 +791,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@enginehub/schematicwebviewer@npm:^5.0.1":
-  version: 5.0.1
-  resolution: "@enginehub/schematicwebviewer@npm:5.0.1"
+"@enginehub/schematicwebviewer@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@enginehub/schematicwebviewer@npm:6.0.0"
   dependencies:
-    "@babylonjs/core": "npm:^8.42.0"
-    "@enginehub/nbt-ts": "npm:^1.3.5"
+    "@babylonjs/core": "npm:^9.40.0"
+    "@enginehub/nbt-ts": "npm:^1.4.1"
     "@enginehub/schematicjs": "npm:^0.10.0"
     buffer: "npm:^6.0.3"
     deepmerge: "npm:^4.3.1"
     gzip-js: "npm:^0.3.2"
-    jszip: "npm:^3.10.1"
-  checksum: 10/c6e045af85c92deea4de3ebb8836bcf415cf5b630d567f67a4a5cdabe723b127a34a29fff74c084e88e102a82205ccf92d9ea44ee4248cb79d89e327568f3811
+    jszip: "npm:^3.10.2"
+  checksum: 10/45ba6d563ed96467a65f3b81dd08a7a2402712c1c8218c280e679b6c40a216d699a43f8be6f288ee48ffd0024665e3d45e488e86ea8fb5e79027b1aa7bc7b477
   languageName: node
   linkType: hard
 
@@ -2985,7 +2985,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jszip@npm:^3.10.1":
+"jszip@npm:^3.10.2":
   version: 3.10.2
   resolution: "jszip@npm:3.10.2"
   dependencies:
@@ -3638,7 +3638,7 @@ __metadata:
   resolution: "paste@workspace:paste"
   dependencies:
     "@enginehub/schematicjs": "npm:^0.10.0"
-    "@enginehub/schematicwebviewer": "npm:^5.0.1"
+    "@enginehub/schematicwebviewer": "npm:^6.0.0"
     "@enginehub/shared": "workspace:*"
     "@google-cloud/storage": "npm:^9.1.0"
     "@types/node": "npm:^26.6.12"
@@ -4909,7 +4909,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "worldedit-golf@workspace:golf"
   dependencies:
-    "@enginehub/schematicwebviewer": "npm:^5.0.1"
+    "@enginehub/schematicwebviewer": "npm:^6.0.0"
     "@enginehub/shared": "workspace:*"
     "@fortawesome/fontawesome-svg-core": "npm:^7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:^7.3.1"
