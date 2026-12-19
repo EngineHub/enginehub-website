@@ -90,10 +90,7 @@ const SchematicComponent: FC<PasteProps> = ({ paste, metadata }) => {
                         renderBars: false,
                         renderArrow: false,
                         backgroundColor: 'transparent',
-                        orbit: false,
-                        graphics: {
-                            antiAliasing: true
-                        }
+                        orbit: false
                     })
                 )
                 .then(schematicViewer => {

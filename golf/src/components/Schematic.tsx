@@ -39,10 +39,7 @@ export const Schematic: FC<SchematicProps> = ({
                         renderBars: !preview,
                         orbitSpeed: 0.01,
                         orbit: !prefersReducedMotion,
-                        backgroundColor: 'transparent',
-                        graphics: {
-                            antiAliasing: true
-                        }
+                        backgroundColor: 'transparent'
                     })
                 )
                 .then(schematicViewer => {
