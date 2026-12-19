@@ -791,9 +791,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@enginehub/schematicwebviewer@npm:^6.0.2":
-  version: 6.0.2
-  resolution: "@enginehub/schematicwebviewer@npm:6.0.2"
+"@enginehub/schematicwebviewer@npm:^6.0.3":
+  version: 6.0.3
+  resolution: "@enginehub/schematicwebviewer@npm:6.0.3"
   dependencies:
     "@babylonjs/core": "npm:^9.40.0"
     "@enginehub/nbt-ts": "npm:^1.4.1"
@@ -802,7 +802,7 @@ __metadata:
     deepmerge: "npm:^4.3.1"
     gzip-js: "npm:^0.3.2"
     jszip: "npm:^3.10.2"
-  checksum: 10/be98732e63a45e5eacfed56b1b29a00ec28b1ae2871e946310040a1c9d77dcbeab30412cc28584d209c9226a5eeaa0bdce6c12debd2c0a6cc8e09215431ad1f1
+  checksum: 10/c5faa2f1049d92e095e1628deeec4c80dbc7026078c59e27b5f8d0032388adec4b118f37c0094a3a8ed41643106190f718bed18031122d6584ef75a6251e7ec2
   languageName: node
   linkType: hard
 
@@ -3638,7 +3638,7 @@ __metadata:
   resolution: "paste@workspace:paste"
   dependencies:
     "@enginehub/schematicjs": "npm:^0.10.0"
-    "@enginehub/schematicwebviewer": "npm:^6.0.2"
+    "@enginehub/schematicwebviewer": "npm:^6.0.3"
     "@enginehub/shared": "workspace:*"
     "@google-cloud/storage": "npm:^9.1.0"
     "@types/node": "npm:^26.6.12"
@@ -4909,7 +4909,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "worldedit-golf@workspace:golf"
   dependencies:
-    "@enginehub/schematicwebviewer": "npm:^6.0.2"
+    "@enginehub/schematicwebviewer": "npm:^6.0.3"
     "@enginehub/shared": "workspace:*"
     "@fortawesome/fontawesome-svg-core": "npm:^7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:^7.3.1"
